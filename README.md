@@ -1,11 +1,17 @@
-# Face Liveness Detector API
+[![DeepFakeShield — Face Liveness Detector](https://raw.githubusercontent.com/DeepfakeShield-Online/face-liveness-detector/main/banner.svg)](https://deepfakeshield.online/face-liveness-detector/)
 
-[![Get an API key](https://img.shields.io/badge/Get_an_API_key-0969DA?style=for-the-badge&logo=keycdn&logoColor=white)](https://deepfakeshield.online/) [![API reference](https://img.shields.io/badge/API_reference-182B45?style=for-the-badge)](https://deepfakeshield.online/deepfake-detection-api/docs/) [![Try online](https://img.shields.io/badge/Try_online-087E70?style=for-the-badge)](https://deepfakeshield.online/face-liveness-detector/)
-
-Is a selfie a live capture, a printed photo or a screen replay? Use the DeepFakeShield face liveness API to check for signs of spoofing during remote onboarding or account recovery.
+[![Get an API key](https://img.shields.io/badge/Get_an_API_key-E65516?style=for-the-badge)](https://deepfakeshield.online/) [![API reference](https://img.shields.io/badge/API_reference-313236?style=for-the-badge)](https://deepfakeshield.online/deepfake-detection-api/docs/) [![Try online](https://img.shields.io/badge/Try_online-505156?style=for-the-badge)](https://deepfakeshield.online/face-liveness-detector/)
 
 > [!IMPORTANT]
-> **To get your API key, visit [deepfakeshield.online](https://deepfakeshield.online/).** Sign in and open the [developer dashboard](https://deepfakeshield.online/dashboard/developers) to generate a key. You can view your API key there anytime and use the **Copy** button to copy it.
+> **🔑 Get your API key at [deepfakeshield.online](https://deepfakeshield.online/)**
+>
+> Sign in and open the [Developer Dashboard](https://deepfakeshield.online/dashboard/developers). Generate a key or use **Copy** to copy your existing key anytime. One key works for image, video and face liveness checks.
+>
+> Keep your key on your server. Send it with each request as `Authorization: Bearer YOUR_API_KEY`.
+
+# Face Liveness Detector API
+
+Is a selfie a live capture, a printed photo or a screen replay? Use the DeepFakeShield face liveness API to check for signs of spoofing during remote onboarding or account recovery.
 
 | DeepFakeShield REST API | Accepted media | Default limits | Per completed check |
 | --- | --- | --- | --- |
