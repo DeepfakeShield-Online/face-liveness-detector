@@ -5,7 +5,7 @@
 Check a selfie for signs of a presentation attack, such as a printed photo or a screen replay. A live result alone cannot tell you whose face is in the image.
 
 > [!IMPORTANT]
-> **To get your API key, visit [deepfakeshield.online](https://deepfakeshield.online/).** Sign in, open the developer dashboard and generate a key. Save it immediately. The full key appears only once.
+> **To get your API key, visit [deepfakeshield.online](https://deepfakeshield.online/).** Sign in and open the [developer dashboard](https://deepfakeshield.online/dashboard/developers) to generate a key. You can view your API key there anytime and use the **Copy** button to copy it.
 
 | DeepFakeShield REST API | Accepted media | Default limits | Per completed check |
 | --- | --- | --- | --- |
