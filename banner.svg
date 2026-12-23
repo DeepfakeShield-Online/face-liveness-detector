@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" font-family="Arial, sans-serif">
+<title>DeepFakeShield — Face Liveness Detector</title>
+<defs>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#e8e6e3"/></pattern>
+<linearGradient id="fade"><stop stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#ffd8bd"/><stop offset="1" stop-color="#fff5ea" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="320" rx="26" fill="white"/>
+<rect x="10" y="10" width="1180" height="300" rx="20" fill="url(#grid)"/>
+<rect x="6" y="6" width="840" height="308" rx="22" fill="url(#fade)"/>
+<ellipse cx="979" cy="160" rx="218" ry="160" fill="url(#glow)"/>
+<svg x="54" y="40" width="238" height="55" viewBox="169 784 1654 383"><title>DeepFake Shield</title><rect x="169.45" y="784.94" width="381.27" height="381.27" rx="102.62" ry="102.62" fill="#e65516"></rect><path d="M417.64,1098.11l19.71,12.83c2.66,1.73,6.17-.16,6.19-3.33l.41-71.83-27.73,57.23c-.88,1.82-.27,4,1.42,5.1Z" fill="#fff"></path><path d="M486.47,1072.68l-15-32.71.28,31.37c0,.75.55,1.39,1.29,1.52l11.76,2c1.23.21,2.19-1.05,1.67-2.18Z" fill="#fff"></path><path d="M263.96,839.67l-39.66,39.5c-5.04,5.02-2.32,13.64,4.69,14.86l164.91,28.66-118.69-83.96c-3.48-2.46-8.24-2.07-11.26.95Z" fill="#fff"></path><path d="M336.96,1094.88l20.72,36.61c2.21,3.9,7.9,3.66,9.78-.4l50.52-109.39-79.74,66.25c-2.05,1.7-2.58,4.62-1.27,6.94Z" fill="#fff"></path><path d="M259.57,1037.96l5.51,55.68c.55,5.55,7.09,8.21,11.36,4.63l124.65-104.59-136.42,36.91c-3.27.88-5.42,4-5.09,7.38Z" fill="#fff"></path><path d="M229.55,938.95l-19.81,54.79c-2.27,6.28,3.45,12.52,9.9,10.81l166.9-44.21-147.74-26.71c-3.97-.72-7.88,1.53-9.25,5.33Z" fill="#fff"></path><g style="font-family:Poppins, Arial, sans-serif;font-weight:600"><text x="619.4" y="1005.62" font-size="239.88" fill="#313236" textLength="1200" lengthAdjust="spacingAndGlyphs" class="text-[#313236] dark:text-white">DeepFake</text><text x="1414.15" y="1134.29" font-size="136.21" textLength="405" lengthAdjust="spacingAndGlyphs" fill="#e65516">shield</text></g></svg>
+<g fill="#313236"><text x="52" y="182" font-size="55" font-weight="700" letter-spacing="-1.6">Face Liveness Detector</text>
+<text x="55" y="229" font-size="25" fill="#505156">Check selfies for printed photos and screen replays.</text>
+<path d="M56 270h38" stroke="#e65516" stroke-width="4"/><text x="110" y="276" font-weight="bold" font-size="16" letter-spacing="2">REST API   ·   PYTHON   ·   NODE.JS   ·   CURL</text></g>
+<g fill="none" stroke="#e65516" opacity=".22"><circle cx="978" cy="160" r="110"/><circle cx="978" cy="160" r="142" stroke-dasharray="4 8"/></g>
+<g transform="translate(978 160) rotate(-6) scale(1.23)"><rect x="-65" y="-59" width="136" height="136" rx="32" fill="#43352a" opacity=".07"/><rect x="-68" y="-68" width="136" height="136" rx="32" fill="white" stroke="#e9e6e3" stroke-width="2"/><g transform="translate(-49 -49) scale(4.08)" stroke="#e65516" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"></path><path d="M7 12.5h2.2l1.3-3 2 6 1.4-3H17"></path></g></g>
+<rect x="1" y="1" width="1198" height="318" rx="26" fill="none" stroke="#eae8e5" stroke-width="2"/>
+</svg>
